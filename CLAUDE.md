@@ -93,7 +93,7 @@ bun install          # or: bun install --frozen-lockfile (CI)
 bun run dev          # local dev server
 bun run test         # vitest (run once): engine + jsdom UI-interaction tests
 bun run test:e2e     # playwright browser smoke tests (needs: bunx playwright install)
-bun run lint         # eslint
+bun run lint         # oxlint
 bun run typecheck
 bun run build        # tsc + vite build → dist/
 bun scripts/rate-check/index.ts --dry-run   # live official-rate check, no writes
